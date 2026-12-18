@@ -1,0 +1,6 @@
+{
+  "name": "Notily",
+  "description": "Numbered text notes and voice memos with instant search and portable HTML export.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
